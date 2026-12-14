@@ -17,10 +17,6 @@ My father wanted to assist our contractor who's more or less technologically imp
 - Flutter (Dart)
 - Runs on Android
 
-## Screenshots
-
-<img src="screenshots/main.png" width="300">
-
 ## Running it locally
 
 ```bash
