@@ -1,17 +1,31 @@
-# pythagorean_theorem
+# Pythagorean Theorem Calculator
 
-A new Flutter project.
+A simple Flutter app I built for my father, who needed a quick way to assist our contractor with building our new house without doing the maths by hand.
 
-## Getting Started
+## What it does
 
-This project is a starting point for a Flutter application.
+- Takes [the two shorter sides (a and b)] and calculates [the hypotenuse (c)] using a² + b² = c²
+- [Also solves for a missing shorter side when the hypotenuse is known]
+- Shows the result [rounded to X decimal places / in metres / in feet]
 
-A few resources to get you started if this is your first Flutter project:
+## Why I built it
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+My father wanted to assist our contractor who's more or less technologically impaired. Generic calculator apps made this slower than it needed to be, so I built one with just the inputs he uses and large, clear buttons.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Built with
+
+- Flutter (Dart)
+- Runs on Android
+
+## Screenshots
+
+<img src="screenshots/main.png" width="300">
+
+## Running it locally
+
+```bash
+git clone https://github.com/Lordmaimaster/pythagorean-theorem.git
+cd pythagorean-theorem
+flutter pub get
+flutter run
+```
